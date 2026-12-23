@@ -3,26 +3,252 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Contractor Photo Punchlist</title>
+  <title>Punch List Photos — Offline Contractor Punch List &amp; Snagging App for iPhone</title>
+  <meta name="description" content="Punch List Photos is a local-first iOS app for contractors, builders, handymen, and site supervisors to log numbered photo-backed punch list and snagging items offline and export clean client reports with no monthly subscription.">
   <style>
-    body {
-      color: #161616;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.55;
-      margin: 40px auto;
-      max-width: 760px;
-      padding: 0 20px;
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --surface: #f6f7f9;
+      --text: #16181d;
+      --muted: #525866;
+      --border: #dfe3ea;
+      --accent: #0f52ba;
+      --badge-bg: #e8f0fe;
+      --badge-text: #0f52ba;
     }
-    h1 { line-height: 1.2; }
-    a { color: #0a66c2; }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --surface: #171a21;
+        --text: #f0f2f5;
+        --muted: #a1a8b5;
+        --border: #2a2f3a;
+        --accent: #6ea8fe;
+        --badge-bg: #1a2942;
+        --badge-text: #8ab8ff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      margin: 0;
+      padding: 32px 20px 64px;
+    }
+    main {
+      margin: 0 auto;
+      max-width: 820px;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+      padding-bottom: 20px;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin: 0 0 10px;
+    }
+    .badge {
+      background: var(--badge-bg);
+      border-radius: 999px;
+      color: var(--badge-text);
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-right: 8px;
+      padding: 3px 10px;
+    }
+    h1 {
+      font-size: 2rem;
+      line-height: 1.2;
+      margin: 8px 0 12px;
+    }
+    h2 {
+      font-size: 1.35rem;
+      line-height: 1.3;
+      margin: 34px 0 12px;
+    }
+    h3 {
+      font-size: 1.05rem;
+      line-height: 1.35;
+      margin: 20px 0 6px;
+    }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 16px; padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      margin: 20px 0;
+      padding: 18px 20px;
+    }
+    .facts {
+      display: grid;
+      gap: 10px 20px;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .facts li { margin: 0; }
+    .facts strong { display: block; font-size: 0.85rem; color: var(--muted); font-weight: 600; }
+    table {
+      border-collapse: collapse;
+      font-size: 0.95rem;
+      margin: 16px 0 22px;
+      width: 100%;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--surface);
+      font-weight: 600;
+    }
+    .notice {
+      border-left: 4px solid var(--accent);
+      background: var(--surface);
+      border-radius: 0 8px 8px 0;
+      padding: 14px 16px;
+      margin: 24px 0;
+      font-size: 0.95rem;
+    }
+    nav a, footer a {
+      color: var(--accent);
+      margin-right: 18px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover, footer a:hover { text-decoration: underline; }
+    footer {
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 40px;
+      padding-top: 18px;
+    }
   </style>
 </head>
 <body>
-  <h1>Contractor Photo Punchlist</h1>
-  <p>Contractor Photo Punchlist is a local-first iOS utility for preparing numbered photo-backed contractor punch list reports.</p>
-  <ul>
-    <li><a href="support.html">Support</a></li>
-    <li><a href="privacy.html">Privacy Policy</a></li>
-  </ul>
+  <main>
+    <header>
+      <p class="meta"><span class="badge">iOS 17+</span><span class="badge">One-Time Purchase ($12.99)</span><span class="badge">Offline Local-First</span>Updated December 2026</p>
+      <h1>Punch List Photos</h1>
+      <p><strong>Punch List Photos</strong> is a local-first iPhone utility built for general contractors, remodelers, handymen, builders, and site supervisors who need to log numbered, photo-backed punch list and snagging items on site and export clean PDF reports—without cloud logins or recurring monthly subscriptions.</p>
+      <nav aria-label="Primary links">
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <section class="card" aria-label="Product summary">
+      <ul class="facts">
+        <li><strong>Platform</strong>iPhone (iOS 17 or later)</li>
+        <li><strong>Pricing Model</strong>$12.99 USD one-time purchase (no subscription)</li>
+        <li><strong>Offline Capability</strong>100% local-first; works in basements &amp; dead zones</li>
+        <li><strong>Account Required</strong>None — no sign-up or cloud sync required</li>
+        <li><strong>Primary Output</strong>Numbered photo-backed punch list / snagging PDF report</li>
+        <li><strong>Built For</strong>Contractors, remodelers, builders, snagging &amp; walkthroughs</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Why Contractors Use Punch List Photos</h2>
+      <p>Most construction field apps charge $30 to $100+ per user per month and require team accounts, project portals, and cellular data just to record a walkthrough. On the other hand, taking photos in the iPhone Camera Roll and texting them to clients or subcontractors creates disorganized threads with missing room names, unclear priorities, and no sign-off trail.</p>
+      <p>Punch List Photos focuses strictly on the job-site walkthrough: capture an issue, attach clear photos, assign a room or trade area, track open vs. resolved status, and generate a structured, numbered report you can hand directly to a homeowner, property manager, or subcontractor.</p>
+      <ul>
+        <li><strong>Numbered item tracking:</strong> Every defect or finishing item receives a consistent number tied to its job, room/location, and notes.</li>
+        <li><strong>Photo-backed documentation:</strong> Attach site photos directly to each punch list or snagging item so nothing gets lost in your personal camera roll.</li>
+        <li><strong>Multi-job organization:</strong> Keep active remodels, handovers, and warranty walkthroughs separated by project.</li>
+        <li><strong>Clean report export:</strong> Export a formatted, shareable punch list report right from your iPhone via Messages, Mail, or AirDrop.</li>
+        <li><strong>Private by default:</strong> All job records and photos stay on your device unless you choose to export and share a report.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>How Punch List Photos Compares</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Feature</th>
+            <th>Punch List Photos (iOS)</th>
+            <th>Enterprise Field Apps (e.g., Fieldwire, Procore)</th>
+            <th>Camera Roll + Notes / Spreadsheet</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Pricing</strong></td>
+            <td>$12.99 one-time purchase</td>
+            <td>Recurring monthly / per-seat subscription</td>
+            <td>Free, but high manual formatting time</td>
+          </tr>
+          <tr>
+            <td><strong>Account &amp; Login</strong></td>
+            <td>None required</td>
+            <td>Mandatory cloud account &amp; seat management</td>
+            <td>No dedicated job structure</td>
+          </tr>
+          <tr>
+            <td><strong>Offline Site Use</strong></td>
+            <td>Full offline capture and export</td>
+            <td>Often requires sync before sharing</td>
+            <td>Offline capture, manual desktop layout</td>
+          </tr>
+          <tr>
+            <td><strong>Client-Ready Report</strong></td>
+            <td>Numbered photo-backed PDF in seconds</td>
+            <td>Available, geared toward large enterprise teams</td>
+            <td>Manual copy-pasting into Word or PDF</td>
+          </tr>
+          <tr>
+            <td><strong>Best Fit</strong></td>
+            <td>Solo contractors, small crews, remodelers, UK/AU snagging</td>
+            <td>Large commercial GCs with multi-office teams</td>
+            <td>Occasional personal notes</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>What is a good offline punch list app for iPhone without a monthly subscription?</h3>
+      <p>Punch List Photos is designed specifically for contractors and builders who want a one-time purchase ($12.99 USD) instead of a recurring SaaS fee. It runs locally on iOS 17+ with no account login, so you can log items and export reports even in basements, rural builds, or new developments with no cell reception.</p>
+
+      <h3>Can I use Punch List Photos for UK or Australian snagging lists?</h3>
+      <p>Yes. While US builders call it a "punch list," UK and Australian builders, site managers, and home buyers use the exact same workflow for "snagging lists" and "defect lists" during new-build handovers and renovation sign-offs.</p>
+
+      <h3>Do my clients or subcontractors need an account to read the report?</h3>
+      <p>No. Reports export as standard files you can send via email, text message, WhatsApp, or AirDrop. Recipients can open and read the numbered photo report immediately on any phone or computer.</p>
+
+      <h3>Where are my job-site photos and project notes stored?</h3>
+      <p>Everything is stored locally on your iPhone. Punch List Photos does not upload your project photos to external servers or lock your records behind a cloud subscription.</p>
+
+      <h3>Who is Punch List Photos NOT built for?</h3>
+      <p>If you need real-time cloud syncing across 50 field technicians, CAD blueprint pinning, or enterprise ERP billing integrations, a full enterprise platform is a better fit. Punch List Photos is purpose-built for speed, simplicity, and ownership by solo pros and small crews.</p>
+
+      <h3>How do I get Punch List Photos on iPhone?</h3>
+      <p>Open the Apple App Store on your iPhone (iOS 17 or later) and search for <strong>"Punch List Photos"</strong>.</p>
+    </section>
+
+    <section class="notice" aria-label="Scope notice">
+      <strong>Scope Notice:</strong> Punch List Photos is a job-site documentation and report organization utility. It does not replace licensed building inspections, architectural sign-offs, or legal contract administration.
+    </section>
+
+    <footer>
+      <p><a href="support.html">Support</a> <a href="privacy.html">Privacy Policy</a></p>
+      <p>Punch List Photos for iOS &middot; Local-First Field Documentation</p>
+    </footer>
+  </main>
 </body>
 </html>
